@@ -14513,27 +14513,6 @@ CATEGORIES:Social Activities
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:defd88a8e9c6835b@portlandresources.org
-DTSTAMP:20261109T000000Z
-DTSTART;TZID=America/Los_Angeles:20260404T083000
-DTEND;TZID=America/Los_Angeles:20260404T133000
-SUMMARY:Beaverton Farmers Market: Main Season Market (April-November)
-DESCRIPTION:Category: Food & Farms\nCost: FREE admission\; SNAP + up to $20
-  Double Up match\nAddress: Beaverton City Library west parking lot\, 12375
-  SW 5th St\, Beaverton\, OR 97005\nWebsite: https://beavertonfarmersmarket
- .com/\nDetails: Added in the October 2026 discovery sweep\; the database h
- ad no Beaverton market. The weekday is inferred from the market calendar's
-  October 31 Halloween listing.
-X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2//EN"><HTML><BODY><p><strong>Category:</strong> Food &amp; Farms</p><p><strong>Cost:</strong> FREE admission; SNAP + up to $20 Double Up match</p><p><strong>Address:</strong> Beaverton City Library west parking lot, 12375 SW 5th St, Beaverton, OR 97005</p><p><strong>Website:</strong> <a href="https://beavertonfarmersmarket.com/">https://beavertonfarmersmarket.com/</a></p><p><strong>Details:</strong> Added in the October 2026 discovery sweep; the database had no Beaverton market. The weekday is inferred from the market calendar&#x27;s October 31 Halloween listing.</p></BODY></HTML>
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-LOCATION:Beaverton City Library west parking lot\, 12375 SW 5th St\, Beaver
- ton\, OR 97005
-URL:https://beavertonfarmersmarket.com/
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20261122T075959Z
-CATEGORIES:Food & Farms
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:24898fabf14cd8f9@portlandresources.org
 DTSTAMP:20261109T000000Z
 DTSTART;TZID=America/Los_Angeles:20270206T100000

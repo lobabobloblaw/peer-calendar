@@ -17645,20 +17645,7 @@
           "schedule_end_date": "2026-11-21",
           "cost": "FREE admission; SNAP + up to $20 Double Up match",
           "audience": [],
-          "resolved_schedule": {
-            "type": "recurring",
-            "frequency": "weekly",
-            "interval": 1,
-            "weekdays": [
-              "SA"
-            ],
-            "month_weeks": [],
-            "anchor_date": "2026-04-04",
-            "until_date": "2026-11-21",
-            "start_time": "08:30",
-            "end_time": "13:30",
-            "end_day_offset": 0
-          }
+          "resolved_schedule": null
         },
         {
           "name": "Winter Market (February-March)",
