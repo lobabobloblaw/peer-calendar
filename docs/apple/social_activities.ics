@@ -116,24 +116,6 @@ CATEGORIES:Social Activities
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:0f12abd9fd11d2d9@portlandresources.org
-DTSTAMP:20261109T000000Z
-DTSTART;TZID=America/Los_Angeles:20261027T140000
-DTEND;TZID=America/Los_Angeles:20261027T160000
-SUMMARY:Multnomah County Library - Adult Drop-In Groups (craft\, games\, la
- nguage exchange): A Good Yarn Knitting & Crochet Group
-DESCRIPTION:Category: Social Activities\nCost: No fee is listed on the even
- t pages (public library programs)\nNote: Only the Tabletop Arcade page say
- s free.\nInfo: Bring your own supplies.\nPhone: 503-988-5123\nWebsite: htt
- ps://multcolib.org/events-classes\nDetails: Added in the October 2026 disc
- overy sweep\; weekly social options\, several in East Multnomah.
-LOCATION:Gregory Heights Library\, 7921 NE Sandy Blvd\, Portland\, OR 97213
-URL:https://multcolib.org/events-classes
-RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20261125T075959Z
-CATEGORIES:Social Activities
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:49b14fd1d2d24768@portlandresources.org
 DTSTAMP:20261109T000000Z
 DTSTART;TZID=America/Los_Angeles:20261028T130000

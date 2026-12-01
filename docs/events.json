@@ -16405,20 +16405,7 @@
           "location": "Gregory Heights Library, 7921 NE Sandy Blvd, Portland, OR 97213",
           "notes": "Bring your own supplies.",
           "audience": [],
-          "resolved_schedule": {
-            "type": "recurring",
-            "frequency": "weekly",
-            "interval": 1,
-            "weekdays": [
-              "TU"
-            ],
-            "month_weeks": [],
-            "anchor_date": "2026-10-27",
-            "until_date": "2026-11-24",
-            "start_time": "14:00",
-            "end_time": "16:00",
-            "end_day_offset": 0
-          }
+          "resolved_schedule": null
         },
         {
           "name": "Crafternoon for Adults",
