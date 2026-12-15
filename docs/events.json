@@ -8095,20 +8095,7 @@
           "schedule_start_date": "2026-09-14",
           "schedule_end_date": "2026-12-13",
           "audience": [],
-          "resolved_schedule": {
-            "type": "recurring",
-            "frequency": "weekly",
-            "interval": 1,
-            "weekdays": [
-              "SA"
-            ],
-            "month_weeks": [],
-            "anchor_date": "2026-09-19",
-            "until_date": "2026-12-13",
-            "start_time": "10:00",
-            "end_time": "11:00",
-            "end_day_offset": 0
-          }
+          "resolved_schedule": null
         },
         {
           "name": "Tai Chi at The Opal",
@@ -8118,20 +8105,7 @@
           "schedule_end_date": "2026-12-13",
           "notes": "THPRD's calendar labels one Monday Tai Chi session '8/10'; confirm the run of this class with THPRD at 503-645-6433.",
           "audience": [],
-          "resolved_schedule": {
-            "type": "recurring",
-            "frequency": "weekly",
-            "interval": 1,
-            "weekdays": [
-              "MO"
-            ],
-            "month_weeks": [],
-            "anchor_date": "2026-09-14",
-            "until_date": "2026-12-13",
-            "start_time": "16:00",
-            "end_time": "17:00",
-            "end_day_offset": 0
-          }
+          "resolved_schedule": null
         },
         {
           "name": "Chair Yoga at Holly Tree",
@@ -8140,20 +8114,7 @@
           "schedule_start_date": "2026-09-14",
           "schedule_end_date": "2026-12-13",
           "audience": [],
-          "resolved_schedule": {
-            "type": "recurring",
-            "frequency": "weekly",
-            "interval": 1,
-            "weekdays": [
-              "TU"
-            ],
-            "month_weeks": [],
-            "anchor_date": "2026-09-15",
-            "until_date": "2026-12-13",
-            "start_time": "14:30",
-            "end_time": "15:30",
-            "end_day_offset": 0
-          }
+          "resolved_schedule": null
         },
         {
           "name": "Chair Fitness at The Barcelona",
@@ -8162,20 +8123,7 @@
           "schedule_start_date": "2026-09-14",
           "schedule_end_date": "2026-12-13",
           "audience": [],
-          "resolved_schedule": {
-            "type": "recurring",
-            "frequency": "weekly",
-            "interval": 1,
-            "weekdays": [
-              "TU"
-            ],
-            "month_weeks": [],
-            "anchor_date": "2026-09-15",
-            "until_date": "2026-12-13",
-            "start_time": "14:30",
-            "end_time": "15:30",
-            "end_day_offset": 0
-          }
+          "resolved_schedule": null
         },
         {
           "name": "Zumba at Cooper Park (fall)",
@@ -8193,20 +8141,7 @@
           "schedule_start_date": "2026-09-14",
           "schedule_end_date": "2026-12-13",
           "audience": [],
-          "resolved_schedule": {
-            "type": "recurring",
-            "frequency": "weekly",
-            "interval": 1,
-            "weekdays": [
-              "TH"
-            ],
-            "month_weeks": [],
-            "anchor_date": "2026-09-17",
-            "until_date": "2026-12-13",
-            "start_time": "09:30",
-            "end_time": "10:30",
-            "end_day_offset": 0
-          }
+          "resolved_schedule": null
         },
         {
           "name": "Kids Fit & Fun at Greenway Park",
@@ -8217,20 +8152,7 @@
           "audience": [
             "children"
           ],
-          "resolved_schedule": {
-            "type": "recurring",
-            "frequency": "weekly",
-            "interval": 1,
-            "weekdays": [
-              "SU"
-            ],
-            "month_weeks": [],
-            "anchor_date": "2026-09-20",
-            "until_date": "2026-12-13",
-            "start_time": "10:00",
-            "end_time": "11:00",
-            "end_day_offset": 0
-          }
+          "resolved_schedule": null
         },
         {
           "name": "Tai Chi at Melilah Park",
