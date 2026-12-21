@@ -302,24 +302,6 @@ CATEGORIES:Social Activities
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:175cbb4adea330ec@portlandresources.org
-DTSTAMP:20261109T000000Z
-DTSTART;TZID=America/Los_Angeles:20261030T110000
-DTEND;TZID=America/Los_Angeles:20261030T130000
-SUMMARY:Multnomah County Library - Adult Drop-In Groups (craft\, games\, la
- nguage exchange): International Women's Sewing Group
-DESCRIPTION:Category: Social Activities\nCost: No fee is listed on the even
- t pages (public library programs)\nNote: Only the Tabletop Arcade page say
- s free.\nInfo: For international women.\nPhone: 503-988-5123\nWebsite: htt
- ps://multcolib.org/events-classes\nDetails: Added in the October 2026 disc
- overy sweep\; weekly social options\, several in East Multnomah.
-LOCATION:Midland Library\, 805 SE 122nd Ave\, Portland\, OR 97233
-URL:https://multcolib.org/events-classes
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20261219T075959Z
-CATEGORIES:Social Activities
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:1bf98995e870225f@portlandresources.org
 DTSTAMP:20261109T000000Z
 DTSTART;TZID=America/Los_Angeles:20261031T130000
@@ -683,40 +665,6 @@ DESCRIPTION:Category: Social Activities\nCost: $2 drop-in\nInfo: Meets in-p
 LOCATION:5440 SE Kellogg Creek Dr\, Milwaukie\, OR 97222
 URL:https://ncprd.org/milwaukie-community-center
 RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270101T075959Z
-CATEGORIES:Social Activities
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:85be696d7c6857bd@portlandresources.org
-DTSTAMP:20261109T000000Z
-DTSTART;TZID=America/Los_Angeles:20260101T180000
-DTEND;TZID=America/Los_Angeles:20260101T191500
-SUMMARY:Milwaukie Community Center: Ukulele Jam Group - Evening
-DESCRIPTION:Category: Social Activities\nCost: $2 drop-in\nAddress: 5440 SE
-  Kellogg Creek Dr\, Milwaukie\, OR 97222\nPhone: 503-653-8100\nWebsite: ht
- tps://ncprd.org/milwaukie-community-center\nDetails: Primary hub for older
-  adults in North Clackamas. Meals on Wheels program delivers 300+ meals da
- ily. Drop-in schedules verified through Q1/Q2 2027 on ncprd.org.
-LOCATION:5440 SE Kellogg Creek Dr\, Milwaukie\, OR 97222
-URL:https://ncprd.org/milwaukie-community-center
-RRULE:FREQ=MONTHLY;BYDAY=1TH,3TH;UNTIL=20261218T075959Z
-CATEGORIES:Social Activities
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:e6dee0b3e2881abf@portlandresources.org
-DTSTAMP:20261109T000000Z
-DTSTART;TZID=America/Los_Angeles:20260102T120000
-DTEND;TZID=America/Los_Angeles:20260102T140000
-SUMMARY:Milwaukie Community Center: Mt. Dulcimer Jam Group
-DESCRIPTION:Category: Social Activities\nCost: $2 drop-in\nAddress: 5440 SE
-  Kellogg Creek Dr\, Milwaukie\, OR 97222\nPhone: 503-653-8100\nWebsite: ht
- tps://ncprd.org/milwaukie-community-center\nDetails: Primary hub for older
-  adults in North Clackamas. Meals on Wheels program delivers 300+ meals da
- ily. Drop-in schedules verified through Q1/Q2 2027 on ncprd.org.
-LOCATION:5440 SE Kellogg Creek Dr\, Milwaukie\, OR 97222
-URL:https://ncprd.org/milwaukie-community-center
-RRULE:FREQ=MONTHLY;BYDAY=1FR,3FR;UNTIL=20261219T075959Z
 CATEGORIES:Social Activities
 TRANSP:TRANSPARENT
 END:VEVENT

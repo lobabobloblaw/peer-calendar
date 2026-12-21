@@ -10166,25 +10166,6 @@ CATEGORIES:Events & Festivals
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:6c03d30cb8f57738@portlandresources.org
-DTSTAMP:20261025T000000Z
-DTSTART;TZID=America/Los_Angeles:20260307T100000
-DTEND;TZID=America/Los_Angeles:20260307T170000
-SUMMARY:Portland Saturday Market: Saturday Market
-DESCRIPTION:Category: Events & Festivals\nCost: FREE\nInfo: March 7 through
-  December 19\, 2026 (no Sunday market)\; live music most Saturdays\nAddres
- s: 2 SW Naito Pkwy\, Portland\, OR 97204\nPhone: (503) 222-6072\nWebsite: 
- https://portlandsaturdaymarket.com/\nDetails: Largest continuously operati
- ng outdoor arts market in the U.S.\, 250+ vendors
-X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2//EN"><HTML><BODY><p><strong>Category:</strong> Events &amp; Festivals</p><p><strong>Cost:</strong> FREE</p><p>March 7 through December 19, 2026 (no Sunday market); live music most Saturdays</p><p><strong>Address:</strong> 2 SW Naito Pkwy, Portland, OR 97204</p><p><strong>Phone:</strong> <a href="tel:(503) 222-6072">(503) 222-6072</a></p><p><strong>Website:</strong> <a href="https://portlandsaturdaymarket.com/">https://portlandsaturdaymarket.com/</a></p><p><strong>Details:</strong> Largest continuously operating outdoor arts market in the U.S., 250+ vendors</p></BODY></HTML>
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-LOCATION:2 SW Naito Pkwy\, Portland\, OR 97204
-URL:https://portlandsaturdaymarket.com/
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20261220T075959Z
-CATEGORIES:Events & Festivals
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:d278ca247411846b@portlandresources.org
 DTSTAMP:20261025T000000Z
 DTSTART;VALUE=DATE:20260214
@@ -12011,26 +11992,6 @@ CATEGORIES:Social Activities
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:175cbb4adea330ec@portlandresources.org
-DTSTAMP:20261109T000000Z
-DTSTART;TZID=America/Los_Angeles:20261030T110000
-DTEND;TZID=America/Los_Angeles:20261030T130000
-SUMMARY:Multnomah County Library - Adult Drop-In Groups (craft\, games\, la
- nguage exchange): International Women's Sewing Group
-DESCRIPTION:Category: Social Activities\nCost: No fee is listed on the even
- t pages (public library programs)\nNote: Only the Tabletop Arcade page say
- s free.\nInfo: For international women.\nPhone: 503-988-5123\nWebsite: htt
- ps://multcolib.org/events-classes\nDetails: Added in the October 2026 disc
- overy sweep\; weekly social options\, several in East Multnomah.
-X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2//EN"><HTML><BODY><p><strong>Category:</strong> Social Activities</p><p><strong>Cost:</strong> No fee is listed on the event pages (public library programs)</p><p><em>Only the Tabletop Arcade page says free.</em></p><p>For international women.</p><p><strong>Phone:</strong> <a href="tel:503-988-5123">503-988-5123</a></p><p><strong>Website:</strong> <a href="https://multcolib.org/events-classes">https://multcolib.org/events-classes</a></p><p><strong>Details:</strong> Added in the October 2026 discovery sweep; weekly social options, several in East Multnomah.</p></BODY></HTML>
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-LOCATION:Midland Library\, 805 SE 122nd Ave\, Portland\, OR 97233
-URL:https://multcolib.org/events-classes
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20261219T075959Z
-CATEGORIES:Social Activities
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:1bf98995e870225f@portlandresources.org
 DTSTAMP:20261109T000000Z
 DTSTART;TZID=America/Los_Angeles:20261031T130000
@@ -12434,44 +12395,6 @@ X-MICROSOFT-CDO-BUSYSTATUS:FREE
 LOCATION:5440 SE Kellogg Creek Dr\, Milwaukie\, OR 97222
 URL:https://ncprd.org/milwaukie-community-center
 RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270101T075959Z
-CATEGORIES:Social Activities
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:85be696d7c6857bd@portlandresources.org
-DTSTAMP:20261109T000000Z
-DTSTART;TZID=America/Los_Angeles:20260101T180000
-DTEND;TZID=America/Los_Angeles:20260101T191500
-SUMMARY:Milwaukie Community Center: Ukulele Jam Group - Evening
-DESCRIPTION:Category: Social Activities\nCost: $2 drop-in\nAddress: 5440 SE
-  Kellogg Creek Dr\, Milwaukie\, OR 97222\nPhone: 503-653-8100\nWebsite: ht
- tps://ncprd.org/milwaukie-community-center\nDetails: Primary hub for older
-  adults in North Clackamas. Meals on Wheels program delivers 300+ meals da
- ily. Drop-in schedules verified through Q1/Q2 2027 on ncprd.org.
-X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2//EN"><HTML><BODY><p><strong>Category:</strong> Social Activities</p><p><strong>Cost:</strong> $2 drop-in</p><p><strong>Address:</strong> 5440 SE Kellogg Creek Dr, Milwaukie, OR 97222</p><p><strong>Phone:</strong> <a href="tel:503-653-8100">503-653-8100</a></p><p><strong>Website:</strong> <a href="https://ncprd.org/milwaukie-community-center">https://ncprd.org/milwaukie-community-center</a></p><p><strong>Details:</strong> Primary hub for older adults in North Clackamas. Meals on Wheels program delivers 300+ meals daily. Drop-in schedules verified through Q1/Q2 2027 on ncprd.org.</p></BODY></HTML>
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-LOCATION:5440 SE Kellogg Creek Dr\, Milwaukie\, OR 97222
-URL:https://ncprd.org/milwaukie-community-center
-RRULE:FREQ=MONTHLY;BYDAY=1TH,3TH;UNTIL=20261218T075959Z
-CATEGORIES:Social Activities
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:e6dee0b3e2881abf@portlandresources.org
-DTSTAMP:20261109T000000Z
-DTSTART;TZID=America/Los_Angeles:20260102T120000
-DTEND;TZID=America/Los_Angeles:20260102T140000
-SUMMARY:Milwaukie Community Center: Mt. Dulcimer Jam Group
-DESCRIPTION:Category: Social Activities\nCost: $2 drop-in\nAddress: 5440 SE
-  Kellogg Creek Dr\, Milwaukie\, OR 97222\nPhone: 503-653-8100\nWebsite: ht
- tps://ncprd.org/milwaukie-community-center\nDetails: Primary hub for older
-  adults in North Clackamas. Meals on Wheels program delivers 300+ meals da
- ily. Drop-in schedules verified through Q1/Q2 2027 on ncprd.org.
-X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2//EN"><HTML><BODY><p><strong>Category:</strong> Social Activities</p><p><strong>Cost:</strong> $2 drop-in</p><p><strong>Address:</strong> 5440 SE Kellogg Creek Dr, Milwaukie, OR 97222</p><p><strong>Phone:</strong> <a href="tel:503-653-8100">503-653-8100</a></p><p><strong>Website:</strong> <a href="https://ncprd.org/milwaukie-community-center">https://ncprd.org/milwaukie-community-center</a></p><p><strong>Details:</strong> Primary hub for older adults in North Clackamas. Meals on Wheels program delivers 300+ meals daily. Drop-in schedules verified through Q1/Q2 2027 on ncprd.org.</p></BODY></HTML>
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-LOCATION:5440 SE Kellogg Creek Dr\, Milwaukie\, OR 97222
-URL:https://ncprd.org/milwaukie-community-center
-RRULE:FREQ=MONTHLY;BYDAY=1FR,3FR;UNTIL=20261219T075959Z
 CATEGORIES:Social Activities
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -14607,25 +14530,6 @@ CATEGORIES:Food & Farms
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:659b65fef6654eba@portlandresources.org
-DTSTAMP:20261109T000000Z
-DTSTART;TZID=America/Los_Angeles:20260404T080000
-DTEND;TZID=America/Los_Angeles:20260404T130000
-SUMMARY:Hollywood Farmers Market: Saturday Market (April-December)
-DESCRIPTION:Category: Food & Farms\nCost: FREE admission\; SNAP + up to $20
-  Double Up Food Bucks match\nAddress: NE Hancock St between NE 44th & NE 4
- 5th Ave\, Portland\, OR 97213\nPhone: 503-709-7403\nWebsite: https://www.h
- ollywoodfarmersmarket.org\nDetails: One of Portland's best farmers markets
-  with full SNAP/EBT support and Double Up Food Bucks matching.
-X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2//EN"><HTML><BODY><p><strong>Category:</strong> Food &amp; Farms</p><p><strong>Cost:</strong> FREE admission; SNAP + up to $20 Double Up Food Bucks match</p><p><strong>Address:</strong> NE Hancock St between NE 44th &amp; NE 45th Ave, Portland, OR 97213</p><p><strong>Phone:</strong> <a href="tel:503-709-7403">503-709-7403</a></p><p><strong>Website:</strong> <a href="https://www.hollywoodfarmersmarket.org">https://www.hollywoodfarmersmarket.org</a></p><p><strong>Details:</strong> One of Portland&#x27;s best farmers markets with full SNAP/EBT support and Double Up Food Bucks matching.</p></BODY></HTML>
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-LOCATION:NE Hancock St between NE 44th & NE 45th Ave\, Portland\, OR 97213
-URL:https://www.hollywoodfarmersmarket.org
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20261220T075959Z
-CATEGORIES:Food & Farms
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:23d83c341d12d666@portlandresources.org
 DTSTAMP:20261109T000000Z
 DTSTART;TZID=America/Los_Angeles:20270109T090000
@@ -14742,28 +14646,6 @@ X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2//EN"><H
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 LOCATION:NE Hancock St between NE 44th & NE 45th Ave\, Portland\, OR 97213
 URL:https://www.hollywoodfarmersmarket.org
-CATEGORIES:Food & Farms
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:0b4dd8cc1ac585cc@portlandresources.org
-DTSTAMP:20261025T000000Z
-DTSTART;TZID=America/Los_Angeles:20261107T090000
-DTEND;TZID=America/Los_Angeles:20261107T140000
-SUMMARY:Portland Farmers Market at PSU: Saturday Market (November-December)
-DESCRIPTION:Category: Food & Farms\nCost: FREE\nInfo: Closed Saturday\, Dec
- ember 26\, 2026.\nAddress: South Park Blocks\, SW Park Ave & SW Montgomery
-  St\, Portland\, OR 97201\nWebsite: https://www.portlandfarmersmarket.org/
- our-markets/psu/\nDetails: Year-round Saturday market on the PSU campus wi
- th full SNAP/EBT support and Double Up Food Bucks matching. Phone not publ
- ished on the market page. Coordinates approximate - re-run geocode_address
- es.py.
-X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2//EN"><HTML><BODY><p><strong>Category:</strong> Food &amp; Farms</p><p><strong>Cost:</strong> FREE</p><p>Closed Saturday, December 26, 2026.</p><p><strong>Address:</strong> South Park Blocks, SW Park Ave &amp; SW Montgomery St, Portland, OR 97201</p><p><strong>Website:</strong> <a href="https://www.portlandfarmersmarket.org/our-markets/psu/">https://www.portlandfarmersmarket.org/our-markets/psu/</a></p><p><strong>Details:</strong> Year-round Saturday market on the PSU campus with full SNAP/EBT support and Double Up Food Bucks matching. Phone not published on the market page. Coordinates approximate - re-run geocode_addresses.py.</p></BODY></HTML>
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-LOCATION:South Park Blocks\, SW Park Ave & SW Montgomery St\, Portland\, OR
-  97201
-URL:https://www.portlandfarmersmarket.org/our-markets/psu/
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20261220T075959Z
 CATEGORIES:Food & Farms
 TRANSP:TRANSPARENT
 END:VEVENT

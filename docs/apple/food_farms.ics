@@ -239,23 +239,6 @@ CATEGORIES:Food & Farms
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:659b65fef6654eba@portlandresources.org
-DTSTAMP:20261109T000000Z
-DTSTART;TZID=America/Los_Angeles:20260404T080000
-DTEND;TZID=America/Los_Angeles:20260404T130000
-SUMMARY:Hollywood Farmers Market: Saturday Market (April-December)
-DESCRIPTION:Category: Food & Farms\nCost: FREE admission\; SNAP + up to $20
-  Double Up Food Bucks match\nAddress: NE Hancock St between NE 44th & NE 4
- 5th Ave\, Portland\, OR 97213\nPhone: 503-709-7403\nWebsite: https://www.h
- ollywoodfarmersmarket.org\nDetails: One of Portland's best farmers markets
-  with full SNAP/EBT support and Double Up Food Bucks matching.
-LOCATION:NE Hancock St between NE 44th & NE 45th Ave\, Portland\, OR 97213
-URL:https://www.hollywoodfarmersmarket.org
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20261220T075959Z
-CATEGORIES:Food & Farms
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:23d83c341d12d666@portlandresources.org
 DTSTAMP:20261109T000000Z
 DTSTART;TZID=America/Los_Angeles:20270109T090000
@@ -360,26 +343,6 @@ DESCRIPTION:Category: Food & Farms\nCost: FREE admission\; SNAP + up to $20
  ing.
 LOCATION:NE Hancock St between NE 44th & NE 45th Ave\, Portland\, OR 97213
 URL:https://www.hollywoodfarmersmarket.org
-CATEGORIES:Food & Farms
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:0b4dd8cc1ac585cc@portlandresources.org
-DTSTAMP:20261025T000000Z
-DTSTART;TZID=America/Los_Angeles:20261107T090000
-DTEND;TZID=America/Los_Angeles:20261107T140000
-SUMMARY:Portland Farmers Market at PSU: Saturday Market (November-December)
-DESCRIPTION:Category: Food & Farms\nCost: FREE\nInfo: Closed Saturday\, Dec
- ember 26\, 2026.\nAddress: South Park Blocks\, SW Park Ave & SW Montgomery
-  St\, Portland\, OR 97201\nWebsite: https://www.portlandfarmersmarket.org/
- our-markets/psu/\nDetails: Year-round Saturday market on the PSU campus wi
- th full SNAP/EBT support and Double Up Food Bucks matching. Phone not publ
- ished on the market page. Coordinates approximate - re-run geocode_address
- es.py.
-LOCATION:South Park Blocks\, SW Park Ave & SW Montgomery St\, Portland\, OR
-  97201
-URL:https://www.portlandfarmersmarket.org/our-markets/psu/
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20261220T075959Z
 CATEGORIES:Food & Farms
 TRANSP:TRANSPARENT
 END:VEVENT

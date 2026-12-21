@@ -479,23 +479,6 @@ CATEGORIES:Events & Festivals
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:6c03d30cb8f57738@portlandresources.org
-DTSTAMP:20261025T000000Z
-DTSTART;TZID=America/Los_Angeles:20260307T100000
-DTEND;TZID=America/Los_Angeles:20260307T170000
-SUMMARY:Portland Saturday Market: Saturday Market
-DESCRIPTION:Category: Events & Festivals\nCost: FREE\nInfo: March 7 through
-  December 19\, 2026 (no Sunday market)\; live music most Saturdays\nAddres
- s: 2 SW Naito Pkwy\, Portland\, OR 97204\nPhone: (503) 222-6072\nWebsite: 
- https://portlandsaturdaymarket.com/\nDetails: Largest continuously operati
- ng outdoor arts market in the U.S.\, 250+ vendors
-LOCATION:2 SW Naito Pkwy\, Portland\, OR 97204
-URL:https://portlandsaturdaymarket.com/
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20261220T075959Z
-CATEGORIES:Events & Festivals
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:d278ca247411846b@portlandresources.org
 DTSTAMP:20261025T000000Z
 DTSTART;VALUE=DATE:20260214

@@ -14595,20 +14595,7 @@
           "cost": "FREE",
           "notes": "March 7 through December 19, 2026 (no Sunday market); live music most Saturdays",
           "audience": [],
-          "resolved_schedule": {
-            "type": "recurring",
-            "frequency": "weekly",
-            "interval": 1,
-            "weekdays": [
-              "SA"
-            ],
-            "month_weeks": [],
-            "anchor_date": "2026-03-07",
-            "until_date": "2026-12-19",
-            "start_time": "10:00",
-            "end_time": "17:00",
-            "end_day_offset": 0
-          }
+          "resolved_schedule": null
         }
       ],
       "dates": null,
@@ -16477,20 +16464,7 @@
           "audience": [
             "women"
           ],
-          "resolved_schedule": {
-            "type": "recurring",
-            "frequency": "weekly",
-            "interval": 1,
-            "weekdays": [
-              "FR"
-            ],
-            "month_weeks": [],
-            "anchor_date": "2026-10-30",
-            "until_date": "2026-12-18",
-            "start_time": "11:00",
-            "end_time": "13:00",
-            "end_day_offset": 0
-          }
+          "resolved_schedule": null
         },
         {
           "name": "Intercambio / Language Exchange",
@@ -23978,23 +23952,7 @@
           "audience": [
             "seniors"
           ],
-          "resolved_schedule": {
-            "type": "recurring",
-            "frequency": "monthly",
-            "interval": 1,
-            "weekdays": [
-              "TH"
-            ],
-            "month_weeks": [
-              1,
-              3
-            ],
-            "anchor_date": "2026-01-01",
-            "until_date": "2026-12-17",
-            "start_time": "18:00",
-            "end_time": "19:15",
-            "end_day_offset": 0
-          }
+          "resolved_schedule": null
         },
         {
           "name": "Mt. Dulcimer Jam Group",
@@ -24004,23 +23962,7 @@
           "audience": [
             "seniors"
           ],
-          "resolved_schedule": {
-            "type": "recurring",
-            "frequency": "monthly",
-            "interval": 1,
-            "weekdays": [
-              "FR"
-            ],
-            "month_weeks": [
-              1,
-              3
-            ],
-            "anchor_date": "2026-01-02",
-            "until_date": "2026-12-18",
-            "start_time": "12:00",
-            "end_time": "14:00",
-            "end_day_offset": 0
-          }
+          "resolved_schedule": null
         },
         {
           "name": "Daytime Bingo",
@@ -30116,20 +30058,7 @@
           "schedule_end_date": "2026-12-19",
           "cost": "FREE admission; SNAP + up to $20 Double Up Food Bucks match",
           "audience": [],
-          "resolved_schedule": {
-            "type": "recurring",
-            "frequency": "weekly",
-            "interval": 1,
-            "weekdays": [
-              "SA"
-            ],
-            "month_weeks": [],
-            "anchor_date": "2026-04-04",
-            "until_date": "2026-12-19",
-            "start_time": "08:00",
-            "end_time": "13:00",
-            "end_day_offset": 0
-          }
+          "resolved_schedule": null
         },
         {
           "name": "Winter Market (January-March 2027)",
@@ -33466,20 +33395,7 @@
           "cost": "FREE",
           "notes": "Closed Saturday, December 26, 2026.",
           "audience": [],
-          "resolved_schedule": {
-            "type": "recurring",
-            "frequency": "weekly",
-            "interval": 1,
-            "weekdays": [
-              "SA"
-            ],
-            "month_weeks": [],
-            "anchor_date": "2026-11-07",
-            "until_date": "2026-12-19",
-            "start_time": "09:00",
-            "end_time": "14:00",
-            "end_day_offset": 0
-          }
+          "resolved_schedule": null
         },
         {
           "id": "psu-market-winter-2027",
