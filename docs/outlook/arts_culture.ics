@@ -1352,25 +1352,6 @@ CATEGORIES:Arts & Culture
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:4f56155096f0f23e@portlandresources.org
-DTSTAMP:20261109T000000Z
-DTSTART;TZID=America/Los_Angeles:20261031T140000
-DTEND;TZID=America/Los_Angeles:20261031T150000
-SUMMARY:Beaverton City Library - Adult Programs: English Conversation Club
-DESCRIPTION:Category: Arts & Culture\nCost: FREE\nAddress: 12375 SW Fifth S
- t\, Beaverton\, OR 97005\nPhone: 503-644-2197\nWebsite: https://www.beaver
- tonlibrary.org/\nDetails: Added in the October 2026 discovery sweep\; the 
- database had no Beaverton City Library entry. Dates for the second session
-  of each series come from the library's list view.
-X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2//EN"><HTML><BODY><p><strong>Category:</strong> Arts &amp; Culture</p><p><strong>Cost:</strong> FREE</p><p><strong>Address:</strong> 12375 SW Fifth St, Beaverton, OR 97005</p><p><strong>Phone:</strong> <a href="tel:503-644-2197">503-644-2197</a></p><p><strong>Website:</strong> <a href="https://www.beavertonlibrary.org/">https://www.beavertonlibrary.org/</a></p><p><strong>Details:</strong> Added in the October 2026 discovery sweep; the database had no Beaverton City Library entry. Dates for the second session of each series come from the library&#x27;s list view.</p></BODY></HTML>
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-LOCATION:Beaverton City Library\, Cathy Stanton Conference Room
-URL:https://www.beavertonlibrary.org/
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20261227T075959Z
-CATEGORIES:Arts & Culture
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:9ed860dc75bbe494@portlandresources.org
 DTSTAMP:20261109T000000Z
 DTSTART;TZID=America/Los_Angeles:20261111T110000

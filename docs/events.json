@@ -16269,20 +16269,7 @@
           "schedule_end_date": "2026-12-26",
           "location": "Midland Library, 805 SE 122nd Ave, Portland, OR 97233",
           "audience": [],
-          "resolved_schedule": {
-            "type": "recurring",
-            "frequency": "weekly",
-            "interval": 1,
-            "weekdays": [
-              "SA"
-            ],
-            "month_weeks": [],
-            "anchor_date": "2026-10-31",
-            "until_date": "2026-12-26",
-            "start_time": "13:30",
-            "end_time": "17:30",
-            "end_day_offset": 0
-          }
+          "resolved_schedule": null
         },
         {
           "name": "Knotty Knitters / Crafty Crocheters",
@@ -16473,20 +16460,7 @@
           "schedule_end_date": "2026-12-26",
           "location": "Kenton Library, 8226 N Denver Ave, Portland, OR 97217",
           "audience": [],
-          "resolved_schedule": {
-            "type": "recurring",
-            "frequency": "weekly",
-            "interval": 1,
-            "weekdays": [
-              "SA"
-            ],
-            "month_weeks": [],
-            "anchor_date": "2026-10-31",
-            "until_date": "2026-12-26",
-            "start_time": "13:00",
-            "end_time": "14:30",
-            "end_day_offset": 0
-          }
+          "resolved_schedule": null
         }
       ],
       "dates": null,
@@ -17850,20 +17824,7 @@
           "location": "Beaverton City Library, Cathy Stanton Conference Room",
           "cost": "FREE",
           "audience": [],
-          "resolved_schedule": {
-            "type": "recurring",
-            "frequency": "weekly",
-            "interval": 1,
-            "weekdays": [
-              "SA"
-            ],
-            "month_weeks": [],
-            "anchor_date": "2026-10-31",
-            "until_date": "2026-12-26",
-            "start_time": "14:00",
-            "end_time": "15:00",
-            "end_day_offset": 0
-          }
+          "resolved_schedule": null
         }
       ],
       "dates": null,

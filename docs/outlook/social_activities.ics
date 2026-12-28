@@ -85,26 +85,6 @@ CATEGORIES:Social Activities
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:b4bd78c64de0982c@portlandresources.org
-DTSTAMP:20261109T000000Z
-DTSTART;TZID=America/Los_Angeles:20261031T133000
-DTEND;TZID=America/Los_Angeles:20261031T173000
-SUMMARY:Multnomah County Library - Adult Drop-In Groups (craft\, games\, la
- nguage exchange): Casual Chess
-DESCRIPTION:Category: Social Activities\nCost: No fee is listed on the even
- t pages (public library programs)\nNote: Only the Tabletop Arcade page say
- s free.\nPhone: 503-988-5123\nWebsite: https://multcolib.org/events-classe
- s\nDetails: Added in the October 2026 discovery sweep\; weekly social opti
- ons\, several in East Multnomah.
-X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2//EN"><HTML><BODY><p><strong>Category:</strong> Social Activities</p><p><strong>Cost:</strong> No fee is listed on the event pages (public library programs)</p><p><em>Only the Tabletop Arcade page says free.</em></p><p><strong>Phone:</strong> <a href="tel:503-988-5123">503-988-5123</a></p><p><strong>Website:</strong> <a href="https://multcolib.org/events-classes">https://multcolib.org/events-classes</a></p><p><strong>Details:</strong> Added in the October 2026 discovery sweep; weekly social options, several in East Multnomah.</p></BODY></HTML>
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-LOCATION:Midland Library\, 805 SE 122nd Ave\, Portland\, OR 97233
-URL:https://multcolib.org/events-classes
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20261227T075959Z
-CATEGORIES:Social Activities
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:5d725bd108707272@portlandresources.org
 DTSTAMP:20261109T000000Z
 DTSTART;TZID=America/Los_Angeles:20261103T173000
@@ -330,26 +310,6 @@ X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2//EN"><H
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 LOCATION:Midland Library\, 805 SE 122nd Ave\, Portland\, OR 97233
 URL:https://multcolib.org/events-classes
-CATEGORIES:Social Activities
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:1bf98995e870225f@portlandresources.org
-DTSTAMP:20261109T000000Z
-DTSTART;TZID=America/Los_Angeles:20261031T130000
-DTEND;TZID=America/Los_Angeles:20261031T143000
-SUMMARY:Multnomah County Library - Adult Drop-In Groups (craft\, games\, la
- nguage exchange): Intercambio / Language Exchange
-DESCRIPTION:Category: Social Activities\nCost: No fee is listed on the even
- t pages (public library programs)\nNote: Only the Tabletop Arcade page say
- s free.\nPhone: 503-988-5123\nWebsite: https://multcolib.org/events-classe
- s\nDetails: Added in the October 2026 discovery sweep\; weekly social opti
- ons\, several in East Multnomah.
-X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2//EN"><HTML><BODY><p><strong>Category:</strong> Social Activities</p><p><strong>Cost:</strong> No fee is listed on the event pages (public library programs)</p><p><em>Only the Tabletop Arcade page says free.</em></p><p><strong>Phone:</strong> <a href="tel:503-988-5123">503-988-5123</a></p><p><strong>Website:</strong> <a href="https://multcolib.org/events-classes">https://multcolib.org/events-classes</a></p><p><strong>Details:</strong> Added in the October 2026 discovery sweep; weekly social options, several in East Multnomah.</p></BODY></HTML>
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-LOCATION:Kenton Library\, 8226 N Denver Ave\, Portland\, OR 97217
-URL:https://multcolib.org/events-classes
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20261227T075959Z
 CATEGORIES:Social Activities
 TRANSP:TRANSPARENT
 END:VEVENT
